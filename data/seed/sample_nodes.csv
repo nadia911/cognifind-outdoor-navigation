@@ -1,0 +1,5 @@
+id,name,type,latitude,longitude,is_entrance,notes,image_url
+1,Main Gate,gate,34.07290012,74.83320045,TRUE,Main entrance,""
+2,Admin Entrance,building_entrance,34.07320067,74.83350012,TRUE,Admin front door,""
+3,Library Entrance,building_entrance,34.07360089,74.83390023,TRUE,Library main door,""
+4,Cafeteria,landmark,34.07390045,74.83420067,FALSE,Students cafeteria,""
